@@ -1,0 +1,25 @@
+# Golang
+/bin/
+/build/
+/*.exe
+*.test
+*.out
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+.env.*
+
+# Proto-gen
+*.pb.go
+*.pb.gw.go
+
+# Node
+node_modules/
+
+# Docker
+*.log
+.DS_Store 
